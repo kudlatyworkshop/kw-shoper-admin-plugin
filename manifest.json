@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Shoper Admin Style",
+  "author": "KudlatyWORKSHOP.com",
+  "version": "1.0",
+  "description": "Override CSS dla panelu admina Shoper (shoparena.pl/admin)",
+  "permissions": [],
+  "host_permissions": ["*://*.shoparena.pl/*"],
+  "content_scripts": [
+    {
+      "matches": ["*://*.shoparena.pl/*"],
+      "js": ["inject.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}
